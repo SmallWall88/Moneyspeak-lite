@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+glossary.json
+MyFinanceGlossary.txt
